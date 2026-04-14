@@ -1,0 +1,15 @@
+{
+  "name": "motores-plantilla",
+  "version": "1.0.0",
+  "description": "Demo de motores de plantilla Pug, HBS y EJS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "hbs": "^4.2.0",
+    "pug": "^3.0.3"
+  }
+}
